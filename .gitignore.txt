@@ -1,0 +1,22 @@
+# Java
+*.class
+*.log
+*.jar
+*.war
+*.ear
+
+# IDE / Build
+/.classpath
+/.project
+/.settings/
+/bin/
+/target/
+/.idea/
+/.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Sensitive files
+db.properties
