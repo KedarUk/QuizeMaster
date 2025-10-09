@@ -54,6 +54,9 @@ public class QuizMasterMain {
 			System.out.println("Enter the username ");
 			String username = scanner.next();
 			
+			System.out.println("Enter the username ");
+			String username1 = scanner.next();
+			
 			System.out.println("Enter the password ");
 			String password = scanner.next();
 			
